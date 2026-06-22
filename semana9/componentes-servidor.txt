@@ -1,0 +1,14 @@
+Sistema operativo:
+Es la capa base que administra los recursos físicos del hardware (CPU, memoria, disco) y proporciona los servicios necesarios para que las aplicaciones puedan ejecutarse. En este entorno, el sistema operativo permite que Node.js pueda acceder al puerto de red y gestionar los procesos.
+
+Node.js:
+Es un entorno de ejecución para JavaScript del lado del servidor. Proporciona el motor V8 de Chrome y un conjunto de módulos (como el sistema de archivos, red, etc.) que permiten crear aplicaciones escalables. En esta práctica, Node.js ejecuta el archivo server.js y maneja las solicitudes HTTP.
+
+Aplicación server.js:
+Es el código escrito con Express que define el comportamiento del servidor. Contiene las rutas (/) y (/estado) que responden a las peticiones de los clientes. Actúa como el punto de entrada de la lógica de negocio de la API.
+
+Puerto (3000):
+Es un número que identifica un proceso de red dentro de una máquina. El servidor "escucha" en el puerto 3000 para recibir solicitudes entrantes. Los clientes deben conectarse a esa dirección y puerto para comunicarse con la aplicación.
+
+Logs:
+Son registros históricos de eventos, errores y actividades que ocurren en el servidor. En esta práctica, los logs se muestran en la terminal (por ejemplo, el mensaje al iniciar). En entornos reales, se guardan en archivos para monitorear el comportamiento, detectar fallos y auditar el sistema.
